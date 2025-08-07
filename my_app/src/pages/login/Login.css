@@ -1,0 +1,296 @@
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #006BB6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Ubuntu", sans-serif;
+}
+
+.login-box {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  display: flex;
+  width: 800px;
+  max-width: 80%;
+  overflow: hidden;
+}
+
+.login-left {
+  padding: 40px;
+  flex: 1;
+}
+
+.login-left h2 {
+  font-family: 'Ubuntu';
+  font-size: 3rem;
+  color: #111;
+  margin-bottom: 3rem;
+  line-height: 1.4;
+}
+
+.github-logo-text {
+  color: #333;
+  font-weight: bold;
+  margin-left: 1rem;
+  font-size: 3.5rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background-color: #f7f6fa;
+  border-radius: 40px;
+  padding: 2rem 2rem;
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+.input-icon {
+  color: #a3a3a3;
+  font-size: 2rem;
+  margin-right: 2rem;
+}
+
+.input-group input {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+  font-size: 1.5rem;
+  color: #4d4d4d;
+  font-weight: 500;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  gap: 8px;
+  margin-top: 4px;
+  color: #6c6a6a;
+  padding-left: 1rem;
+}
+
+.create-btn {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  background-color: #006BB6;
+  color: white;
+  border: none;
+  border-radius: 3rem;
+  font-weight: bold;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+  font-family: 'Funnel Display';
+}
+
+.create-btn:hover {
+  background-color: #015896;
+}
+
+.login-link {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.login-link a {
+  color: #015896;
+  text-decoration: none;
+}
+
+.login-right {
+  flex: 1;
+  background-color: #f4f4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+}
+
+.login-illustration {
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  object-fit: cover;
+  border-radius: 4rem;
+}
+
+/* Extra Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+  .login-box {
+    padding: 2rem;
+  }
+
+  .login-left h2 {
+    font-size: 2.8rem;
+  }
+
+  .create-btn {
+    font-size: 1.8rem;
+  }
+}
+
+/* Large Screens: Laptops / Desktops (1024px and below) */
+@media (max-width: 1024px) {
+  .login-left h2 {
+    font-size: 2.5rem;
+  }
+
+  .github-logo-text {
+    font-size: 3rem;
+  }
+
+  .create-btn {
+    font-size: 1.6rem;
+  }
+
+  .input-icon {
+    font-size: 1.8rem;
+  }
+
+  .input-group input {
+    font-size: 1.3rem;
+  }
+}
+
+/* Tablets: Medium Devices (768px and below) */
+@media (max-width: 768px) {
+  .login-box {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    height: auto;
+    max-width: 60vw;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .login-left {
+    padding: 1.5rem;
+  }
+
+  .login-right {
+    display: none;
+  }
+
+  .login-left h2 {
+    font-size: 2.5rem;
+
+  }
+
+  .github-logo-text {
+    font-size: 2.5rem;
+  }
+
+  .input-group {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .input-icon {
+    font-size: 1.5rem;
+    margin-right: 1.2rem;
+  }
+
+  .input-group input {
+    font-size: 1.2rem;
+  }
+
+  .create-btn {
+    font-size: 1.5rem;
+    padding: 1.2rem;
+  }
+}
+
+/* Phones: Small Devices (576px and below) */
+@media (max-width: 576px) {
+
+  html{
+    font-size: 55%;
+  }
+
+  .login-box{
+    max-width: 70vw;
+  }
+
+  .login-left h2 {
+    font-size: 2rem;
+  }
+
+  .github-logo-text {
+    font-size: 2rem;
+  }
+
+  .create-btn {
+    font-size: 1.4rem;
+  }
+
+  .input-icon {
+    font-size: 1.3rem;
+  }
+
+  .input-group input {
+    font-size: 1.1rem;
+  }
+  .login-link{
+    font-size: 1.4rem;
+  }
+}
+
+/* Extra Small Phones (400px and below) */
+@media (max-width: 400px) {
+
+  html{
+    font-size: 50%;
+  }
+
+  .login-box{
+    max-width: 85vw;
+  }
+
+  .login-left h2 {
+    font-size: 2rem;
+  }
+
+  .github-logo-text {
+    font-size: 1.6rem;
+  }
+
+  .create-btn {
+    font-size: 1.3rem;
+    padding: 1rem;
+  }
+
+  .input-group {
+    padding: 1rem 1rem;
+  }
+
+  .input-group input {
+    font-size: 1rem;
+  }
+
+  .create-btn{
+    max-width: 60vw;
+  }
+  .login-form{
+    justify-content: center;
+    align-items: center;
+  }
+  .login-link{
+    font-size: 1.4rem;
+  }
+}
+
