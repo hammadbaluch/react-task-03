@@ -26,7 +26,7 @@ const Signup = () => {
             </div>
             <div className="input-group">
               <i className="fa-regular fa-envelope input-icon"></i>
-              <input type="text" placeholder="Email Address" required/>
+              <input type="email" placeholder="Email Address" required/>
             </div>
 
             <div className="input-group">

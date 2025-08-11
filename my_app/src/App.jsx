@@ -7,6 +7,8 @@ import Signup from './pages/signup/Signup'
 import Navbar from './components/Nav/Navbar'
 import ErrorPage from './pages/ErrorPage/ErrorPage'
 import User from './pages/User/User'
+import ProtecttedRoute from './components/Nav/ProtecttedRoute'
+import Dashboard from './pages/Dashboard/Dashboard'
 
 function App() {
 
@@ -19,6 +21,11 @@ function App() {
         <Route path='/signup' element={<Signup/>}/>
         <Route path='*' element={<ErrorPage/>}/>
         <Route path='/user/:id' element={<User/>}/>
+        <Route path='/dashboard' element={
+          <ProtecttedRoute>
+            <Dashboard/>
+          </ProtecttedRoute>
+        }/>
       </Routes>
     </Router>
     </>

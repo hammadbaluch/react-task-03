@@ -86,7 +86,7 @@
   width: 100%;
   padding: 1.5rem 1rem;
   text-align: center;
-  background-color: #F567A9;
+  background-color: #f73b93;
   font-weight: bold;
   color: white;
   border: none;
@@ -99,7 +99,7 @@
 }
 
 .signup-create-btn:hover {
-  background-color: #f73b93;
+  background-color: #f12a87;
 }
 
 .signup-link {
